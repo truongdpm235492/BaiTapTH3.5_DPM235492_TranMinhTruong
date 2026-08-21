@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "author": "Tran Minh Truong",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 150.6, "left": -102.8, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -100, "left": 300, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 18.4,
+      "left": -123.4,
+      "rotate": 270,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 180,
+      "left": -30,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn1",
+      "top": 280,
+      "left": -300,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn2",
+      "top": 353,
+      "left": -297.6,
+      "attrs": { "color": "blue" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot2",
+      "top": 248.3,
+      "left": 595,
+      "attrs": { "value": "10000" }
+    }
+  ],
+  "connections": [
+    [ "uno:5V", "bb1:tp.1", "red", [ "h-508", "v70.8" ] ],
+    [ "uno:GND.1", "bb1:tn.1", "black", [ "h-482.7", "v263.3" ] ],
+    [ "uno:9", "led1:A", "red", [ "v4.6", "h-2.2", "v-48", "h-547.2" ] ],
+    [ "led1:C", "r1:1", "black", [ "v132.4", "h67.2", "v-38.4", "h18.55" ] ],
+    [ "r1:2", "bb1:tn.10", "black", [ "v40", "h0" ] ],
+    [ "uno:8", "btn1:1.l", "green", [ "v-80", "h-600", "v360" ] ],
+    [ "btn1:2.l", "bb1:tn.20", "black", [ "v0", "h130" ] ],
+    [ "uno:7", "btn2:1.l", "blue", [ "v-100", "h-805.8", "v543.2" ] ],
+    [ "btn2:2.l", "bb1:tn.30", "black", [ "v3.4", "h569.6" ] ],
+    [ "uno:A0", "pot2:SIG", "green", [ "h250.4", "v273.3", "h-124.4" ] ],
+    [ "pot2:VCC", "bb1:tp.40", "red", [ "v19.2", "h85.6", "v-173.1" ] ],
+    [ "pot2:GND", "bb1:tn.40", "black", [ "v-9.6", "h76.8", "v-287.9" ] ]
+  ],
+  "dependencies": {}
+}
